@@ -1,4 +1,5 @@
-const API_BASE = `${import.meta.env.VITE_API_URL || 'http://localhost:8000/api/v1'}/reconcile`;
+const DEFAULT_API_URL = import.meta.env.DEV ? 'http://localhost:8000/api/v1' : '/api/v1';
+const API_BASE = `${import.meta.env.VITE_API_URL || DEFAULT_API_URL}/reconcile`;
 
 export const runDemoReconciliation = async () => {
   const response = await fetch(`${API_BASE}/demo`, {

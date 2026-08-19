@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Search, ChevronRight } from 'lucide-react';
 
-export function ReconciliationTable({ results, unmatchedA, unmatchedB, onSelectResult, onOverride }) {
+export function ReconciliationTable({ results, unmatchedA, unmatchedB, onSelectResult }) {
   const [activeTab, setActiveTab] = useState('ALL');
   const [searchTerm, setSearchTerm] = useState('');
 

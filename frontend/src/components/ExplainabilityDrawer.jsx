@@ -4,7 +4,7 @@ import { X, Check, AlertOctagon } from 'lucide-react';
 export function ExplainabilityDrawer({ result, onClose, onOverride }) {
   if (!result) return null;
 
-  const { explainability, record_a, record_b, confidence_score, status, match_stage, match_id } = result;
+  const { explainability, record_a, record_b, confidence_score, match_stage, match_id } = result;
   const llm = explainability?.llm_reasoning;
 
   return (
